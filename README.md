@@ -18,57 +18,46 @@ Css
 
 ## Setup Instructions
 
-1. Clone the repository:
-   git clone https://github.com/riyakapoor-tech/care-task-board.git
+1. Use git clone to create a clone of the repository: https://github.com/riyakapoor-tech/care-task-board.git
 
-2. Navigate to project:
-   cd care-task-board
+2. Go to the project by typing cd care-task-board.
 
-3. Install dependencies:
-   npm install
+3. Use npm install to install dependencies.
 
-4. Run the app:
-   npm start
+4. Launch the application: npm start
 
----
 
-## Architecture Overview
+## Overview of Architecture
 
-The application follows a component-based architecture:
+The application's architecture is component-based:
 
-- App.jsx → Handles state management
-- Input.jsx → Handles user input
-- Tasks stored using React useState
-- Tasks are filtered into Pending and Completed
+State management is handled via App.jsx.
+User input is handled via Input.jsx.
+React useState is used to store tasks.
+Pending and Completed tasks are separated out.
 
-Data Flow:
-User Input → State Update → UI Render
+Data Flow: UI Render → State Update → User Input
 
----
 
-## Assumptions & Trade-offs
+## Trade-offs & Assumptions
 
-- This is a frontend-only application
-- No backend or database is used
-- Data is stored temporarily in state
-- Focus is on simplicity and usability
+This application is solely frontend.
+There is no database or backend utilised.
+Data is momentarily kept in state
+The emphasis is on use and simplicity.
 
----
+ ## Known Restrictions
 
-## Known Limitations
+ No data permanence; upon reload, the data is reset.
+Absence of an authentication system
+Absence of backend integration
 
-- No data persistence (data resets on refresh)
-- No authentication system
-- No backend integration
+ ## Upcoming Enhancements
 
----
-
-## Future Improvements
-
-- Add backend (Node.js + MongoDB)
-- Add authentication for staff
-- Add drag-and-drop functionality
-- Add priority levels for tasks
+Include a backend (Node.js + MongoDB).
+Include staff authentication
+Include a drag-and-drop feature.
+Include task priority levels.
 
 ---
 
