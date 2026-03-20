@@ -1,16 +1,83 @@
-# React + Vite
+# Care Task Board (FrontEnd)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## overview
 
-Currently, two official plugins are available:
+This project is a healthcare ask management system designed for dialysis center staff.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+It allows users to:
+Add patient related tasks
+Assign tasks with sate and name
+Mark task as completed
 
-## React Compiler
+## Tech stack:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+React.js
+Javascript
+Bootstrap
+Css
 
-## Expanding the ESLint configuration
+## Setup Instructions
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clone the repository:
+   git clone https://github.com/riyakapoor-tech/care-task-board.git
+
+2. Navigate to project:
+   cd care-task-board
+
+3. Install dependencies:
+   npm install
+
+4. Run the app:
+   npm start
+
+---
+
+## Architecture Overview
+
+The application follows a component-based architecture:
+
+- App.jsx → Handles state management
+- Input.jsx → Handles user input
+- Tasks stored using React useState
+- Tasks are filtered into Pending and Completed
+
+Data Flow:
+User Input → State Update → UI Render
+
+---
+
+## Assumptions & Trade-offs
+
+- This is a frontend-only application
+- No backend or database is used
+- Data is stored temporarily in state
+- Focus is on simplicity and usability
+
+---
+
+## Known Limitations
+
+- No data persistence (data resets on refresh)
+- No authentication system
+- No backend integration
+
+---
+
+## Future Improvements
+
+- Add backend (Node.js + MongoDB)
+- Add authentication for staff
+- Add drag-and-drop functionality
+- Add priority levels for tasks
+
+---
+
+## Demo
+
+### Add task view
+
+![Add task ](./src/assets/Screenshots/add%20task.png)
+
+### Empty state
+
+![empty state](./src/assets/Screenshots/empty-task.png)
