@@ -1,0 +1,54 @@
+/* Input container */
+.cont {
+  display: flex;
+  gap: 15px;
+  margin: 20px;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* Input fields */
+.cont input {
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+/* Task row */
+.todo-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 10px 20px;
+  padding: 10px;
+  border-radius: 6px;
+  background-color: #f8f9fa;
+}
+
+/* Completed task style */
+.completed {
+  text-decoration: line-through;
+  color: gray;
+  background-color: #e0e0e0;
+}
+
+/* Empty message */
+.enjoy {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 18px;
+  color: #777;
+}
+
+/* Section headings */
+h3 {
+  margin-left: 20px;
+  margin-top: 20px;
+  color: #333;
+}
+
+/* Buttons spacing */
+.todo-row button {
+  margin-left: 10px;
+}
